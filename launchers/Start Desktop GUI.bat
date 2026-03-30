@@ -1,0 +1,6 @@
+@echo off
+echo Starting Strip Center Classifier...
+echo.
+cd /d "%~dp0\.."
+cd /d "%~dp0\.." && python interfaces/desktop/gui_interface.py
+pause
